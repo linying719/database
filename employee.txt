@@ -1,0 +1,251 @@
+{
+  "employees": [
+    {
+      "name": "John Smith",
+      "department": "技术部",
+      "position": "高级后端工程师",
+      "skills": {"Python": 5, "Go": 4, "SQL": 4, "分布式系统": 5, "Kafka": 4},
+      "projects": [
+        {"name": "Project Aurora", "role": "订单微服务设计与实现"},
+        {"name": "Project Nebula", "role": "数据管道优化"}
+      ],
+      "tasks": [
+        "设计并实现高并发订单处理服务",
+        "优化数据 ETL 流程，提高查询效率 30%",
+        "指导团队成员进行分布式架构设计"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora 发布后出现延迟，需检查异步处理模块。", "with": "Leanne Wang"},
+        {"type": "Email", "message": "请更新 Aurora 项目文档。", "with": "PM 部门"}
+      ]
+    },
+    {
+      "name": "Leanne Wang",
+      "department": "技术部",
+      "position": "数据分析工程师",
+      "skills": {"Python": 4, "SQL": 5, "ETL": 5, "数据可视化": 4, "Spark": 4},
+      "projects": [
+        {"name": "Project Aurora", "role": "数据分析和报告生成"},
+        {"name": "Project Nebula", "role": "协助构建 ETL 数据管道"}
+      ],
+      "tasks": [
+        "设计数据模型支持 Aurora 报告功能",
+        "优化 ETL 流程减少延迟 20%",
+        "协助团队完成 Spark 集群调优"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora 数据异常，请检查日志。", "with": "John Smith"},
+        {"type": "Email", "message": "请提供 Aurora 项目最新数据集。", "with": "PM 部门"}
+      ]
+    },
+    {
+      "name": "Glenna Li",
+      "department": "技术部",
+      "position": "API开发工程师",
+      "skills": {"Python": 4, "Go": 5, "REST API": 5, "数据库设计": 4},
+      "projects": [
+        {"name": "Project Aurora", "role": "API 维护"},
+        {"name": "Project Nebula", "role": "API 集成"}
+      ],
+      "tasks": [
+        "维护 Aurora API 文档和接口",
+        "修复 Aurora API BUG-234",
+        "优化 Nebula API 性能"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora API BUG-234 已修复，请验证。", "with": "John Smith"},
+        {"type": "Email", "message": "Nebula API 文档已更新。", "with": "Leanne Wang"}
+      ]
+    },
+    {
+      "name": "Clementine Bauch",
+      "department": "产品部",
+      "position": "产品经理",
+      "skills": {"项目管理": 5, "需求分析": 5, "沟通协调": 5},
+      "projects": [
+        {"name": "Project Aurora", "role": "产品需求协调"},
+        {"name": "Project Nebula", "role": "产品规划"}
+      ],
+      "tasks": [
+        "整理 Aurora 项目需求文档",
+        "协调技术团队和 PM 部门沟通",
+        "跟进 Nebula 项目进度"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "请技术团队更新 Aurora 进度。", "with": "John Smith"},
+        {"type": "Email", "message": "提交 Nebula 项目周报。", "with": "Leanne Wang"}
+      ]
+    },
+    {
+      "name": "Patricia Lebsack",
+      "department": "技术部",
+      "position": "前端工程师",
+      "skills": {"JavaScript": 5, "React": 5, "CSS": 4, "HTML": 5},
+      "projects": [
+        {"name": "Project Aurora", "role": "前端界面开发"},
+        {"name": "Project Orion", "role": "仪表盘开发"}
+      ],
+      "tasks": [
+        "实现 Aurora 前端界面",
+        "优化页面加载速度",
+        "协助后端接口联调"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora 前端显示异常，请检查接口。", "with": "John Smith"},
+        {"type": "Email", "message": "提交 Orion 项目 UI 设计稿。", "with": "Clementine Bauch"}
+      ]
+    },
+    {
+      "name": "Chelsey Dietrich",
+      "department": "数据部门",
+      "position": "数据科学家",
+      "skills": {"Python": 5, "机器学习": 5, "数据分析": 5, "SQL": 4},
+      "projects": [
+        {"name": "Project Orion", "role": "模型训练"},
+        {"name": "Project Nebula", "role": "数据分析"}
+      ],
+      "tasks": [
+        "训练预测模型",
+        "优化数据分析流程",
+        "生成业务洞察报告"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Orion 模型训练完成，准备部署。", "with": "Leanne Wang"},
+        {"type": "Email", "message": "Nebula 数据分析结果已发送。", "with": "Glenna Li"}
+      ]
+    },
+    {
+      "name": "Mrs. Dennis Schulist",
+      "department": "技术部",
+      "position": "后端工程师",
+      "skills": {"Python": 4, "Go": 4, "数据库设计": 5, "Docker": 4},
+      "projects": [
+        {"name": "Project Aurora", "role": "后端服务维护"},
+        {"name": "Project Nebula", "role": "微服务开发"}
+      ],
+      "tasks": [
+        "维护 Aurora 后端服务",
+        "开发 Nebula 微服务模块",
+        "数据库优化与备份"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora 服务异常，请排查。", "with": "John Smith"},
+        {"type": "Email", "message": "提交 Nebula 微服务更新。", "with": "Leanne Wang"}
+      ]
+    },
+    {
+      "name": "Kurtis Weissnat",
+      "department": "技术部",
+      "position": "运维工程师",
+      "skills": {"Linux": 5, "Docker": 4, "Kubernetes": 4, "CI/CD": 5},
+      "projects": [
+        {"name": "Project Aurora", "role": "部署与运维"},
+        {"name": "Project Orion", "role": "自动化部署"}
+      ],
+      "tasks": [
+        "配置 Aurora 部署环境",
+        "监控系统运行状态",
+        "建立 Orion CI/CD 流程"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora 部署完成，请测试。", "with": "John Smith"},
+        {"type": "Email", "message": "Orion 自动化部署脚本已上传。", "with": "Chelsey Dietrich"}
+      ]
+    },
+    {
+      "name": "Nicholas Runolfsdottir V",
+      "department": "数据部门",
+      "position": "数据工程师",
+      "skills": {"Python": 4, "SQL": 5, "ETL": 5, "Spark": 4},
+      "projects": [
+        {"name": "Project Nebula", "role": "ETL 流程开发"},
+        {"name": "Project Orion", "role": "数据清洗"}
+      ],
+      "tasks": [
+        "实现 ETL 流程",
+        "优化数据清洗效率",
+        "协助数据分析团队"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Nebula ETL 出现错误，请修复。", "with": "Leanne Wang"},
+        {"type": "Email", "message": "Orion 数据清洗完成。", "with": "Chelsey Dietrich"}
+      ]
+    },
+    {
+      "name": "Glenna Reichert",
+      "department": "产品部",
+      "position": "产品经理",
+      "skills": {"项目管理": 5, "需求分析": 4, "沟通协调": 5},
+      "projects": [
+        {"name": "Project Orion", "role": "产品需求协调"},
+        {"name": "Project Nebula", "role": "项目规划"}
+      ],
+      "tasks": [
+        "整理 Orion 项目需求文档",
+        "协调技术团队与 PM 部门",
+        "跟进 Nebula 项目进度"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "请技术团队更新 Orion 进度。", "with": "Kurtis Weissnat"},
+        {"type": "Email", "message": "提交 Nebula 项目周报。", "with": "Leanne Wang"}
+      ]
+    },
+    {
+      "name": "Clementina DuBuque",
+      "department": "技术部",
+      "position": "前端工程师",
+      "skills": {"JavaScript": 5, "React": 4, "CSS": 5, "HTML": 5},
+      "projects": [
+        {"name": "Project Orion", "role": "前端开发"},
+        {"name": "Project Nebula", "role": "仪表盘开发"}
+      ],
+      "tasks": [
+        "实现 Orion 前端功能",
+        "优化 Nebula 仪表盘体验",
+        "前后端接口联调"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Orion 前端显示异常，请检查接口。", "with": "Kurtis Weissnat"},
+        {"type": "Email", "message": "Nebula UI 改进方案提交。", "with": "Glenna Reichert"}
+      ]
+    },
+    {
+      "name": "Patricia Lebsack",
+      "department": "技术部",
+      "position": "后端工程师",
+      "skills": {"Python": 4, "Go": 4, "数据库设计": 5, "Docker": 4},
+      "projects": [
+        {"name": "Project Aurora", "role": "后端维护"},
+        {"name": "Project Orion", "role": "API 开发"}
+      ],
+      "tasks": [
+        "维护 Aurora 后端服务",
+        "开发 Orion API 模块",
+        "优化数据库查询性能"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Aurora API 需要更新。", "with": "John Smith"},
+        {"type": "Email", "message": "Orion API 已部署测试。", "with": "Clementina DuBuque"}
+      ]
+    },
+    {
+      "name": "Mrs. Dennis Schulist",
+      "department": "数据部门",
+      "position": "数据分析师",
+      "skills": {"Python": 5, "SQL": 4, "ETL": 5, "数据可视化": 4},
+      "projects": [
+        {"name": "Project Orion", "role": "数据分析"},
+        {"name": "Project Nebula", "role": "ETL 流程优化"}
+      ],
+      "tasks": [
+        "分析 Orion 数据",
+        "优化 Nebula ETL 流程",
+        "生成业务报表"
+      ],
+      "interactions": [
+        {"type": "Slack", "message": "Orion 分析完成，请审核。", "with": "Chelsey Dietrich"},
+        {"type": "Email", "message": "Nebula ETL 已优化。", "with": "Nicholas Runolfsdottir V"}
+      ]
+    }
+  ]
+}
